@@ -32,8 +32,8 @@
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;123875649&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;123875649&#34;&gt;
+    &lt;input id=&#34;531689247&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;531689247&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;bash&lt;/span&gt;
       
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;△&#34; data-label-collapse=&#34;▽&#34;&gt;&lt;/span&gt;
@@ -449,6 +449,7 @@ s.label instead
           &lt;p&gt;Some days ago, I tried to use the onboard temperature sensor of the Raspberry Pi Pico using Arduino, but I only found tutorials for &lt;a href=&#34;https://micropython.org/&#34;&gt;MicroPython&lt;/a&gt;. Affortunately, I found a Github issue where someone answered how to do it. So, I decided to create a library based on that code and I want to share it with you. The issue is &lt;a href=&#34;https://github.com/arduino/ArduinoCore-mbed/issues/220&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Consider giving a star to the repository if you find it useful. You can find it &lt;a href=&#34;https://github.com/DeimosHall/RP2040_CPU_Temperature.git&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
           
         
         </description>
@@ -554,8 +555,8 @@ use a terminal utility called &lt;strong&gt;&amp;ldquo;ffmpeg&amp;rdquo;&lt;/str
   &lt;a href=&#34;#my-open-source-projects&#34; class=&#34;h-anchor&#34; aria-hidden=&#34;true&#34;&gt;#&lt;/a&gt;
 &lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://flathub.org/en/apps/dev.deimoshall.Metamorphosis&#34;&gt;Metamorphosis&lt;/a&gt; A desktop application to edit file&amp;rsquo;s metadata with +2,000 installs.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://crates.io/crates/random_str&#34;&gt;random_str&lt;/a&gt; - A Rust library to generate random strings, chars, booleans, and integers with +100,000 downloads.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://flathub.org/en/apps/dev.deimoshall.Metamorphosis&#34;&gt;Metamorphosis&lt;/a&gt; A desktop application to edit file&amp;rsquo;s metadata with +4,000 installs.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://crates.io/crates/random_str&#34;&gt;random_str&lt;/a&gt; - A Rust library to generate random strings, chars, booleans, and integers with +200,000 downloads.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;contact-me&#34;&gt;
   Contact me
