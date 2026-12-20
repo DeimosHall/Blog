@@ -15,6 +15,42 @@
     
     
     <item>
+      <title>Coding Is Not Art</title>
+      <link>https://deimoshall.dev/blog/life-of-a-programmer/2026/coding-is-not-art/</link>
+      <pubDate>Sun, 20 Dec 2026 08:01:21 -0600</pubDate>
+      
+      <guid>https://deimoshall.dev/blog/life-of-a-programmer/2026/coding-is-not-art/</guid>
+      <description>
+        
+          &lt;img src=&#34;https://raw.githubusercontent.com/DeimosHall/blog_images/refs/heads/main/blog/life-of-a-programmer/2026/coding-is-not-art/cover.jpg&#34;/&gt;
+          
+        
+        
+        
+          &lt;p&gt;Yes, coding is art. But at the same time no, coding is not art.&lt;/p&gt;
+&lt;p&gt;In recent days a hot topic in the tech community was whether coding is art or not. I have a strong opinion on it, but I won&amp;rsquo;t try to force it on you. Mainly because it&amp;rsquo;s my personal opinion, and you and I can disagree with each other and both can have reason.&lt;/p&gt;
+
+  &lt;div style=&#34;padding: 15px&#34;&gt;
+    &lt;a &gt;
+      &lt;img src=&#34;https://raw.githubusercontent.com/DeimosHall/blog_images/refs/heads/main/blog/life-of-a-programmer/2026/coding-is-not-art/comment.png&#34;  alt=&#34;My opinion about the topic posted on Mastodon&#34;  class=&#34;center&#34; style=&#34;width: auto; border-radius: 10px;&#34; /&gt;
+    &lt;/a&gt;
+    
+      &lt;div style=&#34;text-align: center; font-size: 0.9em; opacity: 0.8; margin-top: 5px;&#34;&gt;
+        Follow me on Mastodon :D
+      &lt;/div&gt;
+    
+  &lt;/div&gt;
+
+
+&lt;blockquote&gt;
+&lt;p&gt;For different reasons, people out there will try to make you angry. Content creators will look for free engagement, and commenters will look to defend their right side of the world. It&amp;rsquo;s &lt;em&gt;&amp;ldquo;you vs me&amp;rdquo;&lt;/em&gt; everywhere. Don&amp;rsquo;t fall into it. But yes, express an opinion. Just be aware of the game and don&amp;rsquo;t waste your time with uncivilized people.&lt;/p&gt;
+&lt;/blockquote&gt;
+          
+        
+        </description>
+    </item>
+    
+    <item>
       <title>Vibe Coding, Love &amp; Hate</title>
       <link>https://deimoshall.dev/blog/life-of-a-programmer/2026/vibe-coding-love-and-hate/</link>
       <pubDate>Sat, 10 Oct 2026 19:39:25 -0600</pubDate>
@@ -32,8 +68,8 @@
 
 
   &lt;div class=&#34;collapsable-code&#34;&gt;
-    &lt;input id=&#34;531689247&#34; type=&#34;checkbox&#34;  /&gt;
-    &lt;label for=&#34;531689247&#34;&gt;
+    &lt;input id=&#34;843621957&#34; type=&#34;checkbox&#34;  /&gt;
+    &lt;label for=&#34;843621957&#34;&gt;
       &lt;span class=&#34;collapsable-code__language&#34;&gt;bash&lt;/span&gt;
       
       &lt;span class=&#34;collapsable-code__toggle&#34; data-label-expand=&#34;△&#34; data-label-collapse=&#34;▽&#34;&gt;&lt;/span&gt;
